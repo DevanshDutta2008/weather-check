@@ -1,0 +1,13 @@
+// components/LoadingSpinner.jsx
+import React from 'react';
+
+const LoadingSpinner = () => {
+  return (
+    <div className="loading-spinner">
+      <div className="spinner"></div>
+      <p>Fetching weather data...</p>
+    </div>
+  );
+};
+
+export default LoadingSpinner;
